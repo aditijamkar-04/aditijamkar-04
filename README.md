@@ -223,13 +223,25 @@ I believe consistent practice, curiosity, and building real projects are importa
 
 ---
 
-## 📈 Contribution Graph
+
+## 📈 My GitHub Contributions
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=aditijamkar-04&bg_color=141E30&color=C9D1D9&line=4776E6&point=FFFFFF&area=true&area_color=243B55&hide_border=true&custom_title=GitHub%20Contribution%20Graph" width="100%" alt="GitHub Contribution Graph" />
+<a href="https://github.com/aditijamkar-04">
+<img src="https://github.com/aditijamkar-04.png" width="100" alt="GitHub profile" />
+</a>
+
+<br/>
+
+**View my contribution calendar and activity directly on GitHub.**
+
+<a href="https://github.com/aditijamkar-04#contributions">
+<img src="https://img.shields.io/badge/View%20Contribution%20Calendar-4776E6?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 </div>
+
 
 ---
 
