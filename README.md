@@ -211,27 +211,11 @@ I believe consistent practice, curiosity, and building real projects are importa
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=aditijamkar-04&show_icons=true&hide_border=true&title_color=4776E6&icon_color=4776E6&text_color=C9D1D9&bg_color=141E30&rank_icon=github" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=aditijamkar-04&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aditijamkar-04&layout=compact&hide_border=true&title_color=4776E6&text_color=C9D1D9&bg_color=141E30" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=aditijamkar-04&hide_border=true&background=141E30&ring=4776E6&fire=4776E6&currStreakLabel=4776E6&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aditijamkar-04&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
 </div>
-
----
-
-
-## 📈 My GitHub Contributions
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=aditijamkar-04&bg_color=141E30&color=C9D1D9&line=4776E6&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Aditi's GitHub Contribution Graph" />
-
-</div>
-
 
 ---
 
