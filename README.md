@@ -1,12 +1,13 @@
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:301A75,100:00D4FF&height=200&section=header&text=Aditi%20Jamkar&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20%7C%20Data%20Science%20%7C%20Python%20%7C%20SQL&descAlignY=60&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:4776E6&height=200&section=header&text=Aditi%20Jamkar&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20%7C%20Data%20Science%20%7C%20Python%20%7C%20SQL&descAlignY=60&animation=fadeIn" width="100%" />
 
 # AI & Data Science Engineer
 
 ### Python • SQL • Machine Learning • Generative AI
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=750&lines=Building+Practical+AI+Solutions;Exploring+Machine+Learning+%26+Generative+AI;Learning+Python+%7C+SQL+%7C+Data+Science;Turning+Ideas+into+Working+Projects" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=4776E6&center=true&vCenter=true&width=750&lines=Building+Practical+AI+Solutions;Exploring+Machine+Learning+%26+Generative+AI;Learning+Python+%7C+SQL+%7C+Data+Science;Turning+Ideas+into+Working+Projects" alt="Typing animation" />
 
 <br/>
 
@@ -56,7 +57,7 @@ My goal is to grow as an AI and Data Science professional by combining strong fu
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
 <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-<img src="https://img.shields.io/badge/NLP-154F3C?style=for-the-badge" />
+<img src="https://img.shields.io/badge/NLP-243B55?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
 </p>
 
@@ -116,7 +117,7 @@ An AI-powered web application that converts natural-language questions into SQL 
 **Tech Stack:** Python · Flask · Groq API · GPT-OSS 20B · Microsoft SQL Server · PyODBC · SQLGlot · SQLite · HTML · CSS · JavaScript
 
 <a href="https://github.com/aditijamkar-04/TextToSQL-Assistant">
-<img src="https://img.shields.io/badge/View%20Project-GitHub-181717?style=for-the-badge&logo=github" />
+<img src="https://img.shields.io/badge/View%20Project-GitHub-243B55?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 ---
@@ -141,7 +142,7 @@ The project uses text preprocessing and TF-IDF feature extraction to convert rev
 **Tech Stack:** Python · Pandas · NumPy · Scikit-learn · NLP · TF-IDF · Flask · React · JavaScript · MongoDB
 
 <a href="https://github.com/aditijamkar-04/Fake-Review-Detection-Using-ML-and-NLP">
-<img src="https://img.shields.io/badge/View%20Project-GitHub-181717?style=for-the-badge&logo=github" />
+<img src="https://img.shields.io/badge/View%20Project-GitHub-243B55?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 ---
@@ -165,7 +166,7 @@ A structured repository documenting my SQL learning journey through topic-wise c
 **Technology:** Microsoft SQL Server · T-SQL · SSMS
 
 <a href="https://github.com/aditijamkar-04/SQL">
-<img src="https://img.shields.io/badge/View%20Repository-GitHub-181717?style=for-the-badge&logo=github" />
+<img src="https://img.shields.io/badge/View%20Repository-GitHub-243B55?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 ---
@@ -188,7 +189,7 @@ A hands-on collection of Python concepts, programs, and coding exercises develop
 **Technology:** Python · Jupyter Notebook
 
 <a href="https://github.com/aditijamkar-04/-Python">
-<img src="https://img.shields.io/badge/View%20Repository-GitHub-181717?style=for-the-badge&logo=github" />
+<img src="https://img.shields.io/badge/View%20Repository-GitHub-243B55?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 ---
@@ -196,9 +197,9 @@ A hands-on collection of Python concepts, programs, and coding exercises develop
 ## 🌱 Currently Learning & Exploring
 
 <p align="center">
-<img src="https://img.shields.io/badge/Generative%20AI-Exploring-8A2BE2?style=for-the-badge" />
-<img src="https://img.shields.io/badge/LLMs-Learning-4169E1?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Deep%20Learning-Exploring-FF8C00?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Generative%20AI-Exploring-243B55?style=for-the-badge" />
+<img src="https://img.shields.io/badge/LLMs-Learning-4776E6?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Deep%20Learning-Exploring-4169E1?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Data%20Science-Improving-00A86B?style=for-the-badge" />
 </p>
 
@@ -210,13 +211,13 @@ I believe consistent practice, curiosity, and building real projects are importa
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=aditijamkar-04&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=aditijamkar-04&show_icons=true&hide_border=true&title_color=4776E6&icon_color=4776E6&text_color=C9D1D9&bg_color=141E30&rank_icon=github" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aditijamkar-04&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aditijamkar-04&layout=compact&hide_border=true&title_color=4776E6&text_color=C9D1D9&bg_color=141E30" />
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=aditijamkar-04&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=aditijamkar-04&hide_border=true&background=141E30&ring=4776E6&fire=4776E6&currStreakLabel=4776E6&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF" />
 
 </div>
 
@@ -226,7 +227,7 @@ I believe consistent practice, curiosity, and building real projects are importa
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=aditijamkar-04&bg_color=1a1b27&color=70a5fd&line=00d4ff&point=ffffff&area=true&hide_border=true" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=aditijamkar-04&bg_color=141E30&color=C9D1D9&line=4776E6&point=FFFFFF&area=true&area_color=243B55&hide_border=true&custom_title=GitHub%20Contribution%20Graph" width="100%" alt="GitHub Contribution Graph" />
 
 </div>
 
@@ -236,26 +237,36 @@ I believe consistent practice, curiosity, and building real projects are importa
 
 I'm interested in connecting with people who enjoy technology, AI, data science, and building meaningful projects.
 
-<p align="center">
+<div align="center">
+
 <a href="https://www.linkedin.com/in/aditi-jamkar-747306361">
 <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
+
 <a href="mailto:aditijamkar123@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
+
 <a href="https://github.com/aditijamkar-04">
 <img src="https://img.shields.io/badge/GitHub-Follow%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-</p>
 
-### Beyond Coding
+</div>
 
-🥾 Trekking · 🎬 Series & Dramas · 💡 Exploring Technology
+---
 
 <div align="center">
 
-### 💫 "Keep learning. Keep building. Keep growing."
+## 🌸 Beyond Coding
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:301A75,100:00D4FF&height=110&section=footer" width="100%" />
+🥾 Trekking &nbsp; · &nbsp; 🎬 Series & Dramas &nbsp; · &nbsp; 💡 Exploring Technology
+
+<br/>
+
+### 💫 *"Keep learning. Keep building. Keep growing."*
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:4776E6&height=110&section=footer" width="100%" />
 
 </div>
