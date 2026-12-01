@@ -207,19 +207,21 @@ I believe consistent practice, curiosity, and building real projects are importa
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=aditijamkar-04&show_icons=true&hide_border=true&title_color=4776E6&icon_color=4776E6&text_color=C9D1D9&bg_color=141E30&rank_icon=github" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=aditijamkar-04&show_icons=true&hide_border=true&title_color=4776E6&icon_color=4776E6&text_color=C9D1D9&bg_color=141E30&rank_icon=github" alt="GitHub Stats" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aditijamkar-04&layout=compact&hide_border=true&title_color=4776E6&text_color=C9D1D9&bg_color=141E30" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aditijamkar-04&layout=compact&hide_border=true&title_color=4776E6&text_color=C9D1D9&bg_color=141E30" alt="Top Languages" />
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=aditijamkar-04&hide_border=true&background=141E30&ring=4776E6&fire=4776E6&currStreakLabel=4776E6&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF" />
+<img src="https://streak-stats.demolab.com?user=aditijamkar-04&hide_border=true&background=141E30&ring=4776E6&fire=4776E6&currStreakLabel=4776E6&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF" alt="GitHub Streak" />
 
 </div>
+
 
 ---
 
