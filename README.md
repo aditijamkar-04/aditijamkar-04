@@ -1,17 +1,24 @@
- <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:4776E6&height=190&section=header&text=Aditi%20Jamkar&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20%7C%20Data%20Science%20%7C%20Python%20%7C%20SQL&descAlignY=60&animation=fadeIn" width="100%" />
+<div align="center">
 
-### AI & Data Science Engineer | Python, SQL & Machine Learning
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:4776E6&height=200&section=header&text=Aditi%20Jamkar&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20%7C%20Data%20Science%20%7C%20Python%20%7C%20SQL&descAlignY=60&animation=fadeIn" width="100%" />
+
+# AI & Data Science Engineer
+
+### Python • SQL • Machine Learning • Generative AI
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=4776E6&center=true&vCenter=true&width=750&lines=Building+Practical+AI+Solutions;Exploring+Machine+Learning+%26+Generative+AI;Learning+Python+%7C+SQL+%7C+Data+Science;Turning+Ideas+into+Working+Projects" alt="Typing animation" />
+
+<br/>
 
 <a href="https://www.linkedin.com/in/aditi-jamkar-747306361">
-<img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 <a href="https://github.com/aditijamkar-04">
-<img src="https://img.shields.io/badge/GitHub-Explore%20my%20work-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-<a href="https://mail.google.com/mail/?view=cm&fs=1&to=aditijamkar123@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Contact%20Me-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Gmail"/>
+<a href="mailto:aditijamkar123@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 </div>
@@ -20,150 +27,183 @@
 
 ## 👩‍💻 About Me
 
-I'm an **Artificial Intelligence and Data Science Engineer** interested in developing practical applications using Python, SQL, Machine Learning and Artificial Intelligence.
+Hello! I'm an **Artificial Intelligence and Data Science engineering student** interested in building practical applications using Python, SQL, Machine Learning, and Generative AI.
 
-- 💻 Hands-on project experience with Python, Flask and SQL.
-- 📊 Interested in data analysis, database management and machine learning.
-- 🤖 Exploring Generative AI and Large Language Models through practical projects.
-- 🧠 Enjoy solving problems and building data-driven applications.
-- 🚀 Continuously learning and improving my technical skills.
+I enjoy learning new technologies, solving programming problems, and developing projects that connect theoretical concepts with real-world applications.
+
+- 🤖 Interested in Artificial Intelligence, Machine Learning, and Generative AI.
+- 🐍 Developing programming skills with Python.
+- 📊 Learning SQL, data analysis, and database management.
+- 🧠 Exploring NLP, LLMs, and practical AI applications.
+- 🚀 Building projects and continuously improving my technical skills.
+
+My goal is to grow as an AI and Data Science professional by combining strong fundamentals with hands-on development experience.
 
 ---
 
 ## 🧰 Technical Skills
 
-**Programming Languages**
+### Programming & Query Languages
 
-<img src="https://skillicons.dev/icons?i=python,cpp,mysql" />
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
+<img src="https://img.shields.io/badge/T--SQL-0078D4?style=for-the-badge" />
+</p>
 
-**Database & Query Languages**
+### Data Science & Machine Learning
 
-<img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
-<img src="https://img.shields.io/badge/T--SQL-Database%20Queries-0078D4?style=for-the-badge" />
-
-**Data Science & Machine Learning**
-
+<p>
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-<img src="https://img.shields.io/badge/NLTK-154F3C?style=for-the-badge" />
+<img src="https://img.shields.io/badge/NLP-243B55?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+</p>
 
-**Frameworks & AI Technologies**
+### Frameworks & AI Technologies
 
-<img src="https://skillicons.dev/icons?i=flask,html,css" />
-<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" />
-<img src="https://img.shields.io/badge/SQLGlot-SQL%20Parsing-4169E1?style=for-the-badge" />
+<p>
+<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
+<img src="https://img.shields.io/badge/Groq%20API-F55036?style=for-the-badge" />
+<img src="https://img.shields.io/badge/SQLGlot-4169E1?style=for-the-badge" />
+<img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+</p>
 
-**Tools & Development Environment**
+### Tools & Development Environment
 
-<img src="https://img.shields.io/badge/SSMS-Database%20Management-0078D4?style=for-the-badge" />
-<img src="https://skillicons.dev/icons?i=git,github,vscode,mysql,jupyter" />
+<p>
+<img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
+<img src="https://img.shields.io/badge/SSMS-0078D4?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+</p>
 
 ---
 
 ## 🎓 Education
 
-**Bachelor of Engineering – Artificial Intelligence and Data Science**
+**Bachelor of Engineering — Artificial Intelligence and Data Science**
 
-Babasaheb Naik College of Engineering, Pusad
+🏫 Babasaheb Naik College of Engineering, Pusad
 
-2022 – 2026
+📅 2022 – 2026
 
 ---
 
 ## 🚀 Featured Projects
 
-### 1. 🤖 AI-Powered Text-to-SQL Assistant
+### 🤖 AI-Powered Text-to-SQL Assistant
 
-**Natural language questions. SQL answers.**
+> Ask questions in plain English. Get SQL queries and database results.
 
-Developed an AI-powered web application that converts natural-language questions into SQL queries and retrieves results from a Microsoft SQL Server database. The application simplifies database interaction by allowing users to query data without manually writing SQL.
+An AI-powered web application that converts natural-language questions into SQL queries and executes them against a Microsoft SQL Server database.
 
 **Key Features**
+
 - Converts natural-language questions into SQL queries.
-- Retrieves database schema information to support query generation.
+- Retrieves relevant database schema information.
+- Integrates OpenAI GPT-OSS 20B through the Groq API.
 - Validates generated SQL queries using SQLGlot.
-- Restricts query execution to read-only SELECT statements.
+- Restricts execution to read-only SELECT queries.
 - Implements user authentication and role-based access.
 - Provides separate database workspaces for users.
-- Displays query results, SQL explanations and query history.
+- Displays query results, explanations, and query history.
 
-**Technical Highlights**
-- Integrated AI-based SQL generation with database schema retrieval.
-- Implemented SQL parsing and validation before query execution.
-- Added query result limits and execution timeouts.
-- Developed workspace management and database operations.
+**Tech Stack:** Python · Flask · Groq API · GPT-OSS 20B · Microsoft SQL Server · PyODBC · SQLGlot · SQLite · HTML · CSS · JavaScript
 
-**Tech Stack:** Python · Flask · LLM Integration · Microsoft SQL Server · PyODBC · SQLGlot · SQLite · HTML · CSS · JavaScript
-
-🔗 [View AI-Powered Text-to-SQL Assistant](https://github.com/aditijamkar-04/TextToSQL-Assistant)
+<a href="https://github.com/aditijamkar-04/TextToSQL-Assistant">
+<img src="https://img.shields.io/badge/View%20Project-GitHub-243B55?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 ---
 
-### 2. 🔍 Fake Review Detection Using Machine Learning & NLP
+### 🔍 Fake Review Detection Using Machine Learning & NLP
 
-**Identifying potentially fake reviews using Machine Learning and NLP.**
+> Identifying potentially fake reviews using Machine Learning and Natural Language Processing.
 
-Developed a machine learning web application that analyzes online review text and classifies reviews as Fake or Genuine. The project uses Natural Language Processing techniques and TF-IDF feature extraction to convert text into numerical features for machine learning classification.
+A machine learning web application that analyzes online review text and classifies reviews as fake or genuine.
+
+The project uses text preprocessing and TF-IDF feature extraction to convert review text into numerical features for classification.
 
 **Key Features**
-- Analyzes submitted product review text.
-- Preprocesses text before model prediction.
-- Uses TF-IDF for text feature extraction.
-- Explores Logistic Regression, Naive Bayes and Random Forest classifiers.
+
+- Analyzes submitted review text.
+- Applies text preprocessing techniques.
+- Uses TF-IDF for feature extraction.
+- Explores Logistic Regression, Naive Bayes, and Random Forest.
 - Provides review classification through a web interface.
-- Integrates the frontend with the Python machine learning backend.
+- Connects the frontend with a Python-based ML backend.
 
-**Technical Highlights**
-- Applied NLP techniques to prepare textual data.
-- Converted review text into numerical features using TF-IDF.
-- Experimented with multiple machine learning classification algorithms.
-- Used a trained Random Forest model for review prediction.
+**Tech Stack:** Python · Pandas · NumPy · Scikit-learn · NLP · TF-IDF · Flask · React · JavaScript · MongoDB
 
-**Tech Stack:** Python · Pandas · NumPy · Scikit-learn · NLP · TF-IDF · Logistic Regression · Naive Bayes · Random Forest · React · JavaScript · Vite
-
-🔗 [View Fake Review Detection Project](https://github.com/aditijamkar-04/Fake-Review-Detection-Using-ML-and-NLP)
+<a href="https://github.com/aditijamkar-04/Fake-Review-Detection-Using-ML-and-NLP">
+<img src="https://img.shields.io/badge/View%20Project-GitHub-243B55?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 ---
 
-### 3. 🗄️ SQL Server Learning Repository
+### 📊 SQL Learning & Practice Repository
 
-A hands-on collection of SQL Server queries, database concepts and interview practice exercises.
+A structured repository documenting my SQL learning journey through topic-wise concepts, practical query exercises, datasets, and database practice.
 
 **Topics Covered**
-- SQL fundamentals and filtering.
-- Joins and aggregate functions.
-- Subqueries and CTEs.
-- Window functions and interview questions.
 
-**Tech Stack:** Microsoft SQL Server · T-SQL · SSMS
+- SQL Fundamentals and Basic Queries
+- Operators and Functions
+- Aggregation and Grouping
+- SQL Joins
+- Subqueries and CTEs
+- Window Functions
+- SQL Commands and Database Objects
+- Database Design
+- Transactions and Performance
 
-🔗 [View SQL Server Learning Repository](https://github.com/aditijamkar-04/SQL)
+**Technology:** Microsoft SQL Server · T-SQL · SSMS
 
----
-
-### 4. 🐍 Python Practice Repository
-
-A collection of Python programs, practice exercises and coding problems developed while strengthening programming fundamentals.
-
-**Tech Stack:** Python · Jupyter Notebook
-
-🔗 [View Python Practice Repository](https://github.com/aditijamkar-04/-Python)
+<a href="https://github.com/aditijamkar-04/SQL">
+<img src="https://img.shields.io/badge/View%20Repository-GitHub-243B55?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 ---
 
-## 🌱 Currently Exploring
+### 🐍 Python Learning & Practice Repository
 
-<div align="center">
+A hands-on collection of Python concepts, programs, and coding exercises developed while strengthening my programming fundamentals and problem-solving skills.
 
-<img src="https://img.shields.io/badge/Generative%20AI-Exploring-8A2BE2?style=for-the-badge" />
-<img src="https://img.shields.io/badge/LLMs-Learning-4169E1?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Deep%20Learning-Developing-FF8C00?style=for-the-badge" />
-<img src="https://img.shields.io/badge/React-Exploring-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+**Topics Covered**
 
-</div>
+- Operators
+- Control Structures
+- Loops
+- Functions
+- Strings
+- Lists, Tuples, and Sets
+- Regular Expressions
+- Practical Coding Exercises
+
+**Technology:** Python · Jupyter Notebook
+
+<a href="https://github.com/aditijamkar-04/-Python">
+<img src="https://img.shields.io/badge/View%20Repository-GitHub-243B55?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+---
+
+## 🌱 Currently Learning & Exploring
+
+<p align="center">
+<img src="https://img.shields.io/badge/Generative%20AI-Exploring-243B55?style=for-the-badge" />
+<img src="https://img.shields.io/badge/LLMs-Learning-4776E6?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Deep%20Learning-Exploring-4169E1?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Data%20Science-Improving-00A86B?style=for-the-badge" />
+</p>
+
+I believe consistent practice, curiosity, and building real projects are important parts of becoming a better developer.
 
 ---
 
@@ -171,9 +211,23 @@ A collection of Python programs, practice exercises and coding problems develope
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=aditijamkar-04&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=aditijamkar-04&show_icons=true&hide_border=true&title_color=4776E6&icon_color=4776E6&text_color=C9D1D9&bg_color=141E30&rank_icon=github" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aditijamkar-04&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aditijamkar-04&layout=compact&hide_border=true&title_color=4776E6&text_color=C9D1D9&bg_color=141E30" />
+
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=aditijamkar-04&hide_border=true&background=141E30&ring=4776E6&fire=4776E6&currStreakLabel=4776E6&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF" />
+
+</div>
+
+---
+
+## 📈 Contribution Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=aditijamkar-04&bg_color=141E30&color=C9D1D9&line=4776E6&point=FFFFFF&area=true&area_color=243B55&hide_border=true&custom_title=GitHub%20Contribution%20Graph" width="100%" alt="GitHub Contribution Graph" />
 
 </div>
 
@@ -181,24 +235,38 @@ A collection of Python programs, practice exercises and coding problems develope
 
 ## 🤝 Let's Connect & Collaborate
 
-I'm always interested in connecting with people who enjoy technology, learning and building meaningful projects.
+I'm interested in connecting with people who enjoy technology, AI, data science, and building meaningful projects.
 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/aditi-jamkar-747306361">
-<img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
-<a href="https://mail.google.com/mail/?view=cm&fs=1&to=aditijamkar123@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+<a href="mailto:aditijamkar123@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
-### Beyond Coding
-
-🥾 Trekking | 🎬 Series & Dramas | 💡 Exploring Technology
-
-*Keep learning. Keep building. Keep growing.*
+<a href="https://github.com/aditijamkar-04">
+<img src="https://img.shields.io/badge/GitHub-Follow%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4776E6,50:243B55,100:141E30&height=100&section=footer" width="100%" />
+---
+
+<div align="center">
+
+## 🌸 Beyond Coding
+
+🥾 Trekking &nbsp; · &nbsp; 🎬 Series & Dramas &nbsp; · &nbsp; 💡 Exploring Technology
+
+<br/>
+
+### 💫 *"Keep learning. Keep building. Keep growing."*
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:4776E6&height=110&section=footer" width="100%" />
+
+</div>
