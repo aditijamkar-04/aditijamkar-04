@@ -1,161 +1,219 @@
-<div align="center">
+&#x20;\<div align="center">
 
-<img src="https://www.gitskins.com/api/readme-reference/hero?username=aditijamkar-04&theme=neon&role=Frontend%20or%20full-stack%20engineer&location=Pusad%2C%20Maharashtra%2C%20India&v=readme-reference-2" width="100%" alt="Aditi Jamkar profile banner" />
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:301A75,100:00D4FF&height=200&section=header&text=Aditi%20Jamkar&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20%7C%20Data%20Science%20%7C%20Python%20%7C%20SQL&descAlignY=60&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:090979,50:301A75,100:00D4FF\&height=200\&section=header\&text=Aditi%20Jamkar\&fontSize=52\&fontColor=ffffff\&fontAlignY=38\&desc=AI%20%7C%20Data%20Science%20%7C%20Python%20%7C%20SQL\&descAlignY=60\&animation=fadeIn)" width="100%" />
 
-<br/>
+### AI & Data Science Engineer | Python • SQL • Machine Learning • Generative AI
 
-<a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=Orbitron&weight=600&size=26&pause=900&color=7DF9FF&center=true&vCenter=true&width=900&height=66&lines=Frontend%20or%20full-stack%20engineer;Frontend%20or%20full-stack%20engineer;Building%20with%20HTML%20%C2%B7%20Python%20%C2%B7%20Jupyter%20Notebook;Always%20coding%20%C2%B7%20learning%20%C2%B7%20shipping%20%F0%9F%9A%80" alt="" /></a>
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=750&lines=Building+Practical+AI+Solutions;Exploring+Machine+Learning+%26+Generative+AI;Learning+Python+%7C+SQL+%7C+Data+Science;Turning+Ideas+into+Working+Projects](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=00D4FF\&center=true\&vCenter=true\&width=750\&lines=Building+Practical+AI+Solutions;Exploring+Machine+Learning+%26+Generative+AI;Learning+Python+%7C+SQL+%7C+Data+Science;Turning+Ideas+into+Working+Projects)" alt="Typing animation" />
 
-<br/>
+\<br/>
 
-<a href="https://github.com/aditijamkar-04"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;labelColor=0d1117" alt="GitHub" /></a>
+\<a href="[https://www.linkedin.com/in/aditi-jamkar-747306361](https://www.linkedin.com/in/aditi-jamkar-747306361)">   \<img src="[https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/> \</a> \<a href="[https://github.com/aditijamkar-04](https://github.com/aditijamkar-04)">   \<img src="[https://img.shields.io/badge/GitHub-Explore%20my%20work-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Explore%20my%20work-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/> \</a> \<a href="mailto\:aditijamkar123\@gmail.com">   \<img src="[https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/> \</a>
 
-<br/><br/>
+\</div>
 
-<img src="https://img.shields.io/badge/Profile_views-7B5CFF?style=for-the-badge&amp;labelColor=0d1117" alt="Profile views" /> <img src="https://img.shields.io/badge/0_followers-00FFA3?style=for-the-badge&amp;labelColor=0d1117" alt="0 followers" />
+---
 
-</div>
+## 👩‍💻 About Me
 
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=aditijamkar-04&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+Hello! I'm an **Artificial Intelligence and Data Science engineering student** interested in building practical applications using Python, SQL, Machine Learning, and Generative AI.
 
-## ⚡ whoami
+I enjoy learning new technologies, solving programming problems, and developing projects that connect theoretical concepts with real-world applications.
 
-```typescript
-const aditijamkar_04: Developer = {
-  name:      "Aditi Jamkar",
-  role:      "Frontend or full-stack engineer",
-  location:  "Pusad, Maharashtra, India",
-  currently: "building in public",
-  stack:     ["HTML", "Python", "Jupyter Notebook", "TSQL", "CSS", "JavaScript"],
-  mantra:    "Make useful things, then make them delightful 🚀",
-};
-```
+- 🤖 Interested in Artificial Intelligence, Machine Learning, and Generative AI.
+- 🐍 Developing programming skills with Python.
+- 📊 Learning SQL, data analysis, and database management.
+- 🧠 Exploring NLP, LLMs, and practical AI applications.
+- 🚀 Building projects and continuously improving my technical skills.
 
-> Frontend or full-stack engineer
-> 
-> **Collaborations welcome when they are meaningful 🤝**
+My goal is to grow as an AI and Data Science professional by combining strong fundamentals with hands-on development experience.
 
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=aditijamkar-04&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+---
 
-## ⚔️ Tech Arsenal
+## 🧰 Technical Skills
 
-<div align="center">
+**Programming & Query Languages**
 
-<img src="https://skillicons.dev/icons?i=html%2Cpython%2Cjupyter%2Ccss%2Cjavascript&perline=8&theme=dark" alt="Tech stack" />
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white](https://img.shields.io/badge/SQL-CC2927?style=for-the-badge\&logo=microsoftsqlserver\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/T--SQL-0078D4?style=for-the-badge](https://img.shields.io/badge/T--SQL-0078D4?style=for-the-badge)"/>
+\</p>
 
-<br/><br/>
+**Data Science & Machine Learning**
 
-**🧠 AI / ML &nbsp;·&nbsp; ⚙️ Automation**
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/NLP-154F3C?style=for-the-badge](https://img.shields.io/badge/NLP-154F3C?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)"/>
+\</p>
 
-<img src="https://img.shields.io/badge/HTML-e34c26?style=for-the-badge&amp;labelColor=0d1117" alt="HTML" /> <img src="https://img.shields.io/badge/Python-3572A5?style=for-the-badge&amp;labelColor=0d1117" alt="Python" /> <img src="https://img.shields.io/badge/Jupyter_Notebook-DA5B0B?style=for-the-badge&amp;labelColor=0d1117" alt="Jupyter Notebook" /> <img src="https://img.shields.io/badge/TSQL-e38c00?style=for-the-badge&amp;labelColor=0d1117" alt="TSQL" /> <img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&amp;labelColor=0d1117" alt="CSS" /> <img src="https://img.shields.io/badge/JavaScript-f1e05a?style=for-the-badge&amp;labelColor=0d1117" alt="JavaScript" /> <img src="https://img.shields.io/badge/PowerShell-012456?style=for-the-badge&amp;labelColor=0d1117" alt="PowerShell" />
+**Frameworks & AI Technologies**
 
-</div>
+\<p>   \<img src="[https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white](https://img.shields.io/badge/Flask-000000?style=for-the-badge\&logo=flask\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Groq%20API-F55036?style=for-the-badge](https://img.shields.io/badge/Groq%20API-F55036?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/SQLGlot-4169E1?style=for-the-badge](https://img.shields.io/badge/SQLGlot-4169E1?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)"/> \</p>
 
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=aditijamkar-04&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+**Tools & Development Environment**
 
-## 🌌 Featured Projects
+\<p>   \<img src="[https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge\&logo=microsoftsqlserver\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/SSMS-0078D4?style=for-the-badge](https://img.shields.io/badge/SSMS-0078D4?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge\&logo=jupyter\&logoColor=white)"/> \</p>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+---
 
-**TextToSQL-Assistant**
+## 🎓 Education
 
-AI-powered Text-to-SQL Assistant using Flask, Ollama, and SQL Server
+**Bachelor of Engineering — Artificial Intelligence and Data Science**
 
-`HTML` · `0 stars`
+Babasaheb Naik College of Engineering, Pusad
 
-<a href="https://github.com/aditijamkar-04/TextToSQL-Assistant"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
+2022 – 2026
 
-</td>
-<td width="50%" valign="top">
+---
 
-**SQL**
+## 🚀 Featured Projects
 
-Mastering SQL Server through hands-on queries, database concepts, real-world problems, and interview preparation.
+### 1. 🤖 AI-Powered Text-to-SQL Assistant
 
-`TSQL` · `0 stars`
+**Ask questions in plain English. Get SQL queries and database results.**
 
-<a href="https://github.com/aditijamkar-04/SQL"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
+An AI-powered web application that converts natural-language questions into SQL queries and executes them against a Microsoft SQL Server database.
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+**Key Features**
 
-**-Python**
+- Converts natural-language questions into SQL queries.
+- Retrieves relevant database schema information.
+- Integrates OpenAI GPT-OSS 20B through the Groq API.
+- Validates generated SQL queries using SQLGlot.
+- Restricts execution to read-only SELECT queries.
+- Implements user authentication and role-based access.
+- Provides separate database workspaces for users.
+- Displays query results, explanations, and query history.
 
-🐍 **Python Journey** — A hands-on collection of Python programs, practice notebooks, and coding exercises covering everything from programming fundamentals to problem-solving. Built step by step while strengthening my Python skills for AI, Data Science, and software development.
+**Tech Stack:** Python · Flask · Groq API · GPT-OSS 20B · Microsoft SQL Server · PyODBC · SQLGlot · SQLite · HTML · CSS · JavaScript
 
-`Jupyter Notebook` · `0 stars`
+🔗 [**View Project Repository**](https://github.com/aditijamkar-04/TextToSQL-Assistant)
 
-<a href="https://github.com/aditijamkar-04/-Python"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
+---
 
-</td>
-<td width="50%" valign="top">
+### 2. 🔍 Fake Review Detection Using Machine Learning & NLP
 
-**Fake-Review-Detection-Using-ML-and-NLP**
+**Identifying potentially fake reviews using Machine Learning and Natural Language Processing.**
 
-A Machine Learning and NLP-based web application that detects fake and genuine online reviews using TF-IDF feature extraction and classification models such as Logistic Regression, Naive Bayes, and Random Forest.
+A machine learning web application that analyzes online review text and classifies reviews as fake or genuine.
 
-`JavaScript` · `0 stars`
+The project uses text preprocessing and TF-IDF feature extraction to convert review text into numerical features for classification.
 
-<a href="https://github.com/aditijamkar-04/Fake-Review-Detection-Using-ML-and-NLP"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
+**Key Features**
 
-</td>
-</tr>
-</table>
+- Analyzes submitted review text.
+- Applies text preprocessing techniques.
+- Uses TF-IDF for feature extraction.
+- Explores Logistic Regression, Naive Bayes, and Random Forest.
+- Provides review classification through a web interface.
+- Connects the frontend with a Python-based ML backend.
 
-<details>
-<summary><b>More work samples</b> &nbsp;<i>(click to expand)</i></summary>
+**Tech Stack:** Python · Pandas · NumPy · Scikit-learn · NLP · TF-IDF · Flask · React · JavaScript · MongoDB
 
-<br/>
+🔗 [**View Project Repository**](https://github.com/aditijamkar-04/Fake-Review-Detection-Using-ML-and-NLP)
 
-- **aditijamkar-04** — AI &amp; Data Science Engineer with hands-on experience in Machine Learning and Python development. Passionate about creating impactful AI solutions and continuously learning emerging technologies. · <a href="https://github.com/aditijamkar-04/aditijamkar-04"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
+---
 
-</details>
+### 3. 📊 SQL Learning & Practice Repository
 
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=aditijamkar-04&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+A structured repository documenting my SQL learning journey through topic-wise concepts, practical query exercises, datasets, and database practice.
 
-## 📊 GitHub Stats
+**Topics Covered**
 
-<div align="center">
+- SQL Fundamentals and Basic Queries
+- Operators and Functions
+- Aggregation and Grouping
+- SQL Joins
+- Subqueries and CTEs
+- Window Functions
+- SQL Commands and Database Objects
+- Database Design
+- Transactions and Performance
 
-<img src="https://www.gitskins.com/api/section/stats?username=aditijamkar-04&theme=neon&v=neon-circuit-stats-1" width="100%" alt="GitHub stats" />
+**Technology:** Microsoft SQL Server · T-SQL · SSMS
 
-<br/>
+🔗 [**View SQL Repository**](https://github.com/aditijamkar-04/SQL)
 
-<img src="https://www.gitskins.com/api/section/heatmap?username=aditijamkar-04&theme=neon&style=aura" width="100%" alt="Contribution activity" />
+---
 
-</div>
+### 4. 🐍 Python Learning & Practice Repository
 
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=aditijamkar-04&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+A hands-on collection of Python concepts, programs, and coding exercises developed while strengthening my programming fundamentals and problem-solving skills.
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=aditijamkar-04&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F196162330%3Fv%3D4" alt="aditijamkar-04 heatmap visual" />
-</p>
+**Topics Covered**
 
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=aditijamkar-04&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+- Operators
+- Control Structures
+- Loops
+- Functions
+- Strings
+- Lists, Tuples, and Sets
+- Regular Expressions
+- Practical Coding Exercises
 
-## 🏆 Beyond the Code
+**Technology:** Python · Jupyter Notebook
 
-* 🧠 **Profile signal:** 52 contributions in the last year
-* 🚀 **Builder energy:** 5 public repositories
-* ⭐ **Community signal:** 0 stars across featured work
-* 🗣️ **Open to:** interesting collaborations and useful products
+🔗 [**View Python Repository**](https://github.com/aditijamkar-04/-Python)
 
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=aditijamkar-04&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+---
 
-<div align="center">
+## 🌱 Currently Learning & Exploring
 
-## 🤝 Let's Build Something Meaningful
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Generative%20AI-Exploring-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Generative%20AI-Exploring-8A2BE2?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/LLMs-Learning-4169E1?style=for-the-badge](https://img.shields.io/badge/LLMs-Learning-4169E1?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Deep%20Learning-Exploring-FF8C00?style=for-the-badge](https://img.shields.io/badge/Deep%20Learning-Exploring-FF8C00?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Data%20Science-Improving-00A86B?style=for-the-badge](https://img.shields.io/badge/Data%20Science-Improving-00A86B?style=for-the-badge)"/>
+\</p>
 
-I build useful software and enjoy turning ambitious ideas into working products.
+I believe consistent practice, curiosity, and building real projects are important parts of becoming a better developer.
 
-<a href="https://github.com/aditijamkar-04"><img src="https://img.shields.io/badge/Start_a_conversation-7B5CFF?style=for-the-badge&amp;labelColor=0d1117" alt="Start a conversation" /></a>
+---
 
-<br/><br/>
+## 📊 GitHub Statistics
 
-***⭐ From [Aditi Jamkar](https://github.com/aditijamkar-04) · built with code, AI & a little chaos 😈***
+\<div align="center">
 
-</div>
+\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=aditijamkar-04&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=aditijamkar-04\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub statistics"/>
+
+\<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=aditijamkar-04&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=aditijamkar-04\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most used languages"/>
+
+\<br/>
+
+\<img src="[https://github-readme-streak-stats.herokuapp.com/?user=aditijamkar-04&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=aditijamkar-04\&theme=tokyonight\&hide_border=true)" alt="GitHub contribution streak"/>
+
+\</div>
+
+---
+
+## 📈 Contribution Graph
+
+\<div align="center">
+
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=aditijamkar-04&bg_color=1a1b27&color=70a5fd&line=00d4ff&point=ffffff&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=aditijamkar-04\&bg_color=1a1b27\&color=70a5fd\&line=00d4ff\&point=ffffff\&area=true\&hide_border=true)" width="100%" alt="GitHub contribution activity graph"/>
+
+\</div>
+
+---
+
+## 🤝 Let's Connect & Collaborate
+
+I'm interested in connecting with people who enjoy technology, AI, data science, and building meaningful projects.
+
+\<p align="center">   \<a href="[https://www.linkedin.com/in/aditi-jamkar-747306361](https://www.linkedin.com/in/aditi-jamkar-747306361)">     \<img src="[https://img.shields.io/badge/LinkedIn-Let](https://img.shields.io/badge/LinkedIn-Let)'s%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>   \</a>   \<a href="mailto\:aditijamkar123\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Say%20Hello-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>   \</a>   \<a href="[https://github.com/aditijamkar-04](https://github.com/aditijamkar-04)">     \<img src="[https://img.shields.io/badge/GitHub-Follow%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow%20My%20Work-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a> \</p>
+
+### Beyond Coding
+
+🥾 Trekking · 🎬 Series & Dramas · 💡 Exploring Technology
+
+\<div align="center">
+
+**"Keep learning. Keep building. Keep growing."**
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:301A75,100:00D4FF&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:090979,50:301A75,100:00D4FF\&height=110\&section=footer)" width="100%"/>
+
+\</div>
