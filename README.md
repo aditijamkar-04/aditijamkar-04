@@ -209,15 +209,17 @@ I believe consistent practice, curiosity, and building real projects are importa
 
 
 
+
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img height="170" src="https://github-stats-extended.vercel.app/api?username=aditijamkar-04&show_icons=true&hide_border=true&title_color=4776E6&icon_color=4776E6&text_color=C9D1D9&bg_color=141E30&rank_icon=github" alt="GitHub Statistics" />
+<img width="49%" height="170" src="https://github-stats-extended.vercel.app/api?username=aditijamkar-04&show_icons=true&hide_border=true&title_color=4776E6&icon_color=4776E6&text_color=C9D1D9&bg_color=141E30&rank_icon=github" alt="GitHub Statistics" />
 
-<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=aditijamkar-04&layout=compact&hide_border=true&title_color=4776E6&text_color=C9D1D9&bg_color=141E30" alt="Top Languages" />
+<img width="49%" height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=aditijamkar-04&layout=compact&hide_border=true&title_color=4776E6&text_color=C9D1D9&bg_color=141E30" alt="Top Languages" />
 
 </div>
+
 
 
 
