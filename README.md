@@ -194,6 +194,68 @@ A hands-on collection of Python concepts, programs, and coding exercises develop
 
 ---
 
+---
+
+### 🔢 NumPy — Numerical Computing & Practice
+
+A hands-on repository documenting my learning of NumPy for numerical computing, array manipulation, mathematical operations, and scientific calculations.
+
+**Topics Covered**
+- NumPy Arrays and Array Creation
+- Array Indexing and Slicing
+- Array Operations and Manipulation
+- Mathematical and Statistical Operations
+- Random Number Generation
+- Matrix Operations
+- Practical Numerical Exercises
+
+**Technology:** Python · NumPy
+
+🔗 [View NumPy Repository](https://github.com/aditijamkar-04/NumPy)
+
+---
+
+### 🐼 Pandas — Data Analysis & Manipulation
+
+A practical repository focused on learning Pandas through DataFrame operations, data cleaning, data transformation, and dataset-based exercises.
+
+**Topics Covered**
+- Series and DataFrames
+- Data Selection and Filtering
+- Merging DataFrames
+- GroupBy and Aggregation
+- Applying Functions
+- Data Cleaning and Preprocessing
+- Feature Engineering
+- Practical Dataset Analysis
+
+**Datasets Practised:** IPL, Laptop, Bengaluru Housing, Titanic, Quikr Cars, Loan, Breast Cancer, and Stroke.
+
+**Technology:** Python · Pandas · NumPy
+
+🔗 [View Pandas Repository](https://github.com/aditijamkar-04/Pandas)
+
+---
+
+### 📊 Statistics — Statistical Concepts & Practice
+
+A learning repository focused on developing a strong foundation in Statistics and understanding its importance in Data Science and Machine Learning.
+
+This repository documents my statistical learning and practice through concepts, calculations, and exercises.
+
+**Focus Areas**
+- Statistical Fundamentals
+- Descriptive Statistics
+- Probability
+- Statistical Measures
+- Data Interpretation
+- Statistical Concepts for Data Science
+
+**Technology:** Statistics · Python (where applicable)
+
+🔗 [View Statistics Repository](https://github.com/aditijamkar-04/Statistics)
+
+
 ## 🌱 Currently Learning & Exploring
 
 <p align="center">
