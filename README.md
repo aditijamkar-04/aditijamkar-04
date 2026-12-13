@@ -1,5 +1,4 @@
-
-<div align="center">
+ <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:4776E6&height=200&section=header&text=Aditi%20Jamkar&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20%7C%20Data%20Science%20%7C%20Python%20%7C%20SQL&descAlignY=60&animation=fadeIn" width="100%" />
 
@@ -194,13 +193,12 @@ A hands-on collection of Python concepts, programs, and coding exercises develop
 
 ---
 
----
-
 ### 🔢 NumPy — Numerical Computing & Practice
 
 A hands-on repository documenting my learning of NumPy for numerical computing, array manipulation, mathematical operations, and scientific calculations.
 
 **Topics Covered**
+
 - NumPy Arrays and Array Creation
 - Array Indexing and Slicing
 - Array Operations and Manipulation
@@ -211,7 +209,9 @@ A hands-on repository documenting my learning of NumPy for numerical computing, 
 
 **Technology:** Python · NumPy
 
-🔗 [View NumPy Repository](https://github.com/aditijamkar-04/NumPy)
+<a href="https://github.com/aditijamkar-04/NumPy">
+<img src="https://img.shields.io/badge/View%20Repository-GitHub-243B55?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 ---
 
@@ -220,6 +220,7 @@ A hands-on repository documenting my learning of NumPy for numerical computing, 
 A practical repository focused on learning Pandas through DataFrame operations, data cleaning, data transformation, and dataset-based exercises.
 
 **Topics Covered**
+
 - Series and DataFrames
 - Data Selection and Filtering
 - Merging DataFrames
@@ -233,7 +234,9 @@ A practical repository focused on learning Pandas through DataFrame operations, 
 
 **Technology:** Python · Pandas · NumPy
 
-🔗 [View Pandas Repository](https://github.com/aditijamkar-04/Pandas)
+<a href="https://github.com/aditijamkar-04/Pandas">
+<img src="https://img.shields.io/badge/View%20Repository-GitHub-243B55?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 ---
 
@@ -244,6 +247,7 @@ A learning repository focused on developing a strong foundation in Statistics an
 This repository documents my statistical learning and practice through concepts, calculations, and exercises.
 
 **Focus Areas**
+
 - Statistical Fundamentals
 - Descriptive Statistics
 - Probability
@@ -253,8 +257,11 @@ This repository documents my statistical learning and practice through concepts,
 
 **Technology:** Statistics · Python (where applicable)
 
-🔗 [View Statistics Repository](https://github.com/aditijamkar-04/Statistics)
+<a href="https://github.com/aditijamkar-04/Statistics">
+<img src="https://img.shields.io/badge/View%20Repository-GitHub-243B55?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
+---
 
 ## 🌱 Currently Learning & Exploring
 
@@ -269,10 +276,6 @@ I believe consistent practice, curiosity, and building real projects are importa
 
 ---
 
-
-
-
-
 ## 📊 GitHub Statistics
 
 <div align="center">
@@ -282,10 +285,6 @@ I believe consistent practice, curiosity, and building real projects are importa
 <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=aditijamkar-04&layout=compact&hide_border=true&title_color=4776E6&text_color=C9D1D9&bg_color=141E30" width="49%" height="180" alt="Top Languages" />
 
 </div>
-
-
-
-
 
 ---
 
